@@ -4,6 +4,7 @@
 
 This repository answers questions posed by Carl Pomerance and Simon Rubinstein-Salzedo in *Cyclotomic Coincidences*. All results below have been checked in Lean. [Original paper](https://doi.org/10.1080/10586458.2019.1660741)
 
+- **The distances of all nonzero complex coincidences have exact lower and upper endpoints.** The infimum is the same constant α as for real coincidences and is approached by positive real examples. The maximum is 2, attained by Φ₂(2) = Φ₆(2) = 3. Every nonreal coincidence satisfies 0.71 < |z| < 2. [Theorem, proof and Lean verification](InnerBound/GlobalExtrema.md)
 - **The sharp lower bound for real coincidences** lies strictly between 0.51953279508364 and 0.51953279508365. No nonzero real coincidence attains this bound. In every interval immediately above it, Φ₄ coincides with another cyclotomic polynomial. [Proof and numerical certificate](SharpProof.md)
 - **Both inequalities in Conjecture 7.2 are decided.** Every nonreal coincidence has modulus greater than 0.71, proving the conjectured lower bound of 1/√2. The pair Φ₁₇₇ and Φ₂₃₁ has a nonreal coincidence of modulus approximately 1.415753601, exceeding the proposed upper bound √2. [Universal lower bound](InnerBound/README.md) · [Upper counterexample](COINCIDENCES.md#conjecture-72)
 - **Conjecture 7.3 is false.** For every prime p ≥ 67 the coprime indices p and 8 give a nonreal coincidence of modulus at most 11/12. Distinct primes give distinct points. [Proof](COINCIDENCES.md#conjecture-73)

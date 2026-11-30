@@ -1,0 +1,9 @@
+Lean 4.33.1 with mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474
+lake --no-cache build +GlobalExtrema
+
+info: InnerBound/Lean/Annulus.lean:15:0: 'CycloOuter.nonreal_coincidence_annulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SharpCertified.lean:54:0: 'CycloSmall.Sharp.optimal_radius_decimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InnerBound/Lean/GlobalExtrema.lean:18:0: 'CycloOuter.global_radial_extrema' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InnerBound/Lean/GlobalExtrema.lean:19:0: 'CycloOuter.nonreal_coincidence_annulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InnerBound/Lean/GlobalExtrema.lean:20:0: 'CycloSmall.Sharp.optimal_radius_decimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8911 jobs).

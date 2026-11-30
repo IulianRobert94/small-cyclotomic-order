@@ -10,6 +10,8 @@ $$
 
 Carl Pomerance and Simon Rubinstein-Salzedo conjectured that every such z lies in the annulus bounded by 1/√2 and √2. The theorem proves their strict lower inequality with a larger radius, since (71/100)² = 5041/10000 > 1/2. Their upper inequality has a counterexample with indices 177 and 231. Together these results decide both inequalities in Conjecture 7.2. The optimal inner radius remains undetermined. [Original paper, p. 13](https://math.dartmouth.edu/~carlp/Cyclo081919.pdf#page=13) · [Upper counterexample](../COINCIDENCES.md#conjecture-72)
 
+The combined result determines the greatest lower bound and the maximum for all nonzero complex coincidences, and gives the upper radius 2 for nonreal points. [Global extrema and the corrected annulus](GlobalExtrema.md)
+
 ## Why a finite certificate suffices for all indices
 
 For n > 1, write n = h rad(n), where rad(n) is the product of the distinct prime divisors of n. The logarithm of Φₙ on the unit disk has a power series in zʰ. Its coefficients have magnitude at most one, and each coefficient depends only on the primes dividing its exponent. Consequently, the low coefficients of the difference of two logarithms depend on finitely many prime membership decisions, even when the indices themselves are arbitrarily large.

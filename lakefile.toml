@@ -173,4 +173,13 @@ roots = [
   "Rows.Cap1",
   "Rows.Cap2",
   "Rows.Cap3",
+  "OuterLog",
+  "OuterBound",
+  "HalfEval",
+  "OuterTransfer",
+  "Annulus",
+  "GlobalLower",
+  "OuterGlobalCore",
+  "GlobalUpper",
+  "GlobalExtrema",
 ]
