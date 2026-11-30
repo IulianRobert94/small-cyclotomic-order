@@ -5,7 +5,7 @@
 This repository answers questions posed by Carl Pomerance and Simon Rubinstein-Salzedo in *Cyclotomic Coincidences*. All results below have been checked in Lean. [Original paper](https://doi.org/10.1080/10586458.2019.1660741)
 
 - **The sharp lower bound for real coincidences** lies strictly between 0.51953279508364 and 0.51953279508365. No nonzero real coincidence attains this bound. In every interval immediately above it, Φ₄ coincides with another cyclotomic polynomial. [Proof and numerical certificate](SharpProof.md)
-- **Conjecture 7.2 is false.** Φ₁₇₇ and Φ₂₃₁ take the same value at a nonreal point of modulus approximately 1.415753601, greater than √2. [Counterexample and independent verification](COINCIDENCES.md#conjecture-72)
+- **Both inequalities in Conjecture 7.2 are decided.** Every nonreal coincidence has modulus greater than 0.71, proving the conjectured lower bound of 1/√2. The pair Φ₁₇₇ and Φ₂₃₁ has a nonreal coincidence of modulus approximately 1.415753601, exceeding the proposed upper bound √2. [Universal lower bound](InnerBound/README.md) · [Upper counterexample](COINCIDENCES.md#conjecture-72)
 - **Conjecture 7.3 is false.** For every prime p ≥ 67 the coprime indices p and 8 give a nonreal coincidence of modulus at most 11/12. Distinct primes give distinct points. [Proof](COINCIDENCES.md#conjecture-73)
 - **The small-argument ordering has a least element followed by the order type of the rationals.** The same ordering works throughout (0,α], up to the sharp real bound above. [WCNT 019:10 proof](CyclotomicOrder.lean) · [Optimal interval](SharpCertified.lean)
 

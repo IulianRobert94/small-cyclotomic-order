@@ -1,0 +1,271 @@
+import CellMerge
+
+namespace CycloCells.Rows.E11
+open CycloCells
+set_option maxRecDepth 8000
+set_option maxHeartbeats 80000000
+private def shape : RowSpec := (.first 11)
+private def w0 : Parameters := ⟨(-755914244096),68719476736,780653255721,97184016000,103079215104⟩
+private def w1 : Parameters := ⟨(-618475290624),68719476736,700803905682,97184016000,103079215104⟩
+private def w2 : Parameters := ⟨(-755914244096),137438953472,780653255721,97184016000,103079215104⟩
+private def w3 : Parameters := ⟨(-721554505728),171798691840,780653255721,48592008000,51539607552⟩
+private def w4 : Parameters := ⟨(-721554505728),240518168576,780653255721,48592008000,51539607552⟩
+private def w5 : Parameters := ⟨(-618475290624),206158430208,740131415367,97184016000,103079215104⟩
+private def w6 : Parameters := ⟨(-687194767360),274877906944,780653255721,97184016000,103079215104⟩
+private def w7 : Parameters := ⟨(-687194767360),343597383680,780653255721,97184016000,103079215104⟩
+private def w8 : Parameters := ⟨(-618475290624),343597383680,780653255721,97184016000,103079215104⟩
+private def w9 : Parameters := ⟨(-549755813888),412316860416,780653255721,194368031999,206158430208⟩
+private def w10 : Parameters := ⟨(-412316860416),137438953472,614645685440,194368031999,206158430208⟩
+private def w11 : Parameters := ⟨(-137438953472),137438953472,388736063997,194368031999,206158430208⟩
+private def w12 : Parameters := ⟨(-412316860416),412316860416,777472127994,194368031999,206158430208⟩
+private def w13 : Parameters := ⟨(-137438953472),412316860416,614645685440,194368031999,206158430208⟩
+private def w14 : Parameters := ⟨(-549755813888),549755813888,780653255721,194368031999,206158430208⟩
+private def w15 : Parameters := ⟨(-412316860416),549755813888,780653255721,194368031999,206158430208⟩
+private def w16 : Parameters := ⟨(-343597383680),618475290624,780653255721,97184016000,103079215104⟩
+private def w17 : Parameters := ⟨(-343597383680),687194767360,780653255721,97184016000,103079215104⟩
+private def w18 : Parameters := ⟨(-274877906944),687194767360,780653255721,97184016000,103079215104⟩
+private def w19 : Parameters := ⟨(-206158430208),618475290624,740131415367,97184016000,103079215104⟩
+private def w20 : Parameters := ⟨(-68719476736),618475290624,700803905682,97184016000,103079215104⟩
+private def w21 : Parameters := ⟨(-240518168576),721554505728,780653255721,48592008000,51539607552⟩
+private def w22 : Parameters := ⟨(-171798691840),721554505728,780653255721,48592008000,51539607552⟩
+private def w23 : Parameters := ⟨(-137438953472),755914244096,780653255721,97184016000,103079215104⟩
+private def w24 : Parameters := ⟨(-68719476736),755914244096,780653255721,97184016000,103079215104⟩
+private def w25 : Parameters := ⟨137438953472,137438953472,388736063997,194368031999,206158430208⟩
+private def w26 : Parameters := ⟨412316860416,137438953472,614645685440,194368031999,206158430208⟩
+private def w27 : Parameters := ⟨137438953472,412316860416,614645685440,194368031999,206158430208⟩
+private def w28 : Parameters := ⟨412316860416,412316860416,777472127994,194368031999,206158430208⟩
+private def w29 : Parameters := ⟨618475290624,68719476736,700803905682,97184016000,103079215104⟩
+private def w30 : Parameters := ⟨755914244096,68719476736,780653255721,97184016000,103079215104⟩
+private def w31 : Parameters := ⟨618475290624,206158430208,740131415367,97184016000,103079215104⟩
+private def w32 : Parameters := ⟨721554505728,171798691840,780653255721,48592008000,51539607552⟩
+private def w33 : Parameters := ⟨755914244096,137438953472,780653255721,97184016000,103079215104⟩
+private def w34 : Parameters := ⟨721554505728,240518168576,780653255721,48592008000,51539607552⟩
+private def w35 : Parameters := ⟨618475290624,343597383680,780653255721,97184016000,103079215104⟩
+private def w36 : Parameters := ⟨687194767360,274877906944,780653255721,97184016000,103079215104⟩
+private def w37 : Parameters := ⟨687194767360,343597383680,780653255721,97184016000,103079215104⟩
+private def w38 : Parameters := ⟨549755813888,412316860416,780653255721,194368031999,206158430208⟩
+private def w39 : Parameters := ⟨68719476736,618475290624,700803905682,97184016000,103079215104⟩
+private def w40 : Parameters := ⟨206158430208,618475290624,740131415367,97184016000,103079215104⟩
+private def w41 : Parameters := ⟨68719476736,755914244096,780653255721,97184016000,103079215104⟩
+private def w42 : Parameters := ⟨171798691840,721554505728,780653255721,48592008000,51539607552⟩
+private def w43 : Parameters := ⟨240518168576,721554505728,780653255721,48592008000,51539607552⟩
+private def w44 : Parameters := ⟨137438953472,755914244096,780653255721,97184016000,103079215104⟩
+private def w45 : Parameters := ⟨343597383680,618475290624,780653255721,97184016000,103079215104⟩
+private def w46 : Parameters := ⟨412316860416,549755813888,780653255721,194368031999,206158430208⟩
+private def w47 : Parameters := ⟨274877906944,687194767360,780653255721,97184016000,103079215104⟩
+private def w48 : Parameters := ⟨343597383680,687194767360,780653255721,97184016000,103079215104⟩
+private def w49 : Parameters := ⟨549755813888,549755813888,780653255721,194368031999,206158430208⟩
+private def t0 : CoverTree := .outside
+private theorem v0 : t0.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-1099511627776),0,274877906944⟩ = true := by decide +kernel
+private def t1 : CoverTree := (.leaf 13 w0)
+private theorem v1 : t1.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-824633720832),0,137438953472⟩ = true := by decide +kernel
+private def t2 : CoverTree := (.leaf 5 w1)
+private theorem v2 : t2.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-687194767360),0,137438953472⟩ = true := by decide +kernel
+private def t3 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 10 w2) (.leaf 7 w3) .outside (.leaf 7 w4)) (.quad (.leaf 10 w2) (.leaf 7 w3) .outside (.leaf 7 w4))) (.branch 0 7 (.quad (.leaf 10 w2) (.leaf 7 w3) .outside (.leaf 7 w4)) (.quad (.leaf 10 w2) (.leaf 7 w3) .outside (.leaf 7 w4))))
+private theorem v3 : t3.check shape ⟨2048,12⟩ ⟨0,2060⟩ ⟨(-824633720832),137438953472,137438953472⟩ = true := by decide +kernel
+private def t4 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 10 w2) (.leaf 7 w3) .outside (.leaf 7 w4)) (.quad (.leaf 10 w2) (.leaf 7 w3) .outside (.leaf 7 w4))) (.branch 0 7 (.quad (.leaf 10 w2) (.leaf 7 w3) .outside (.leaf 7 w4)) (.quad (.leaf 10 w2) (.leaf 7 w3) .outside (.leaf 7 w4))))
+private theorem v4 : t4.check shape ⟨2056,4⟩ ⟨8,2052⟩ ⟨(-824633720832),137438953472,137438953472⟩ = true := by decide +kernel
+private def t5 : CoverTree := (.branch 0 3 t3 t4)
+private theorem v5 : t5.check shape ⟨2048,4⟩ ⟨0,2052⟩ ⟨(-824633720832),137438953472,137438953472⟩ = true := branch_accept (by decide +kernel) v3 v4
+private def t6 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 10 w2) (.leaf 7 w3) .outside (.leaf 7 w4)) (.quad (.leaf 10 w2) (.leaf 7 w3) .outside (.leaf 7 w4))) (.branch 0 7 (.quad (.leaf 10 w2) (.leaf 7 w3) .outside (.leaf 7 w4)) (.quad (.leaf 10 w2) (.leaf 7 w3) .outside (.leaf 7 w4))))
+private theorem v6 : t6.check shape ⟨2052,8⟩ ⟨4,2056⟩ ⟨(-824633720832),137438953472,137438953472⟩ = true := by decide +kernel
+private def t7 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 10 w2) (.leaf 7 w3) .outside (.leaf 7 w4)) (.quad (.leaf 10 w2) (.leaf 7 w3) .outside (.leaf 7 w4))) (.branch 0 7 (.quad (.leaf 10 w2) (.leaf 7 w3) .outside (.leaf 7 w4)) (.quad (.leaf 10 w2) (.leaf 7 w3) .outside (.leaf 7 w4))))
+private theorem v7 : t7.check shape ⟨2060,0⟩ ⟨12,2048⟩ ⟨(-824633720832),137438953472,137438953472⟩ = true := by decide +kernel
+private def t8 : CoverTree := (.branch 0 3 t6 t7)
+private theorem v8 : t8.check shape ⟨2052,0⟩ ⟨4,2048⟩ ⟨(-824633720832),137438953472,137438953472⟩ = true := branch_accept (by decide +kernel) v6 v7
+private def t9 : CoverTree := (.branch 0 2 t5 t8)
+private theorem v9 : t9.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-824633720832),137438953472,137438953472⟩ = true := branch_accept (by decide +kernel) v5 v8
+private def t10 : CoverTree := (.leaf 6 w5)
+private theorem v10 : t10.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-687194767360),137438953472,137438953472⟩ = true := by decide +kernel
+private def t11 : CoverTree := (.quad t1 t2 t9 t10)
+private theorem v11 : t11.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-824633720832),0,274877906944⟩ = true := quad_accept (by decide +kernel) v1 v2 v9 v10
+private def t12 : CoverTree := .outside
+private theorem v12 : t12.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-1099511627776),274877906944,274877906944⟩ = true := by decide +kernel
+private def t13 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad .outside (.leaf 9 w6) .outside (.leaf 9 w7)) (.quad .outside (.leaf 9 w6) .outside (.leaf 9 w7))) (.branch 0 7 (.quad .outside (.leaf 9 w6) .outside (.leaf 9 w7)) (.quad .outside (.leaf 9 w6) .outside (.leaf 9 w7))))
+private theorem v13 : t13.check shape ⟨2048,12⟩ ⟨0,2060⟩ ⟨(-824633720832),274877906944,137438953472⟩ = true := by decide +kernel
+private def t14 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad .outside (.leaf 9 w6) .outside (.leaf 9 w7)) (.quad .outside (.leaf 9 w6) .outside (.leaf 9 w7))) (.branch 0 7 (.quad .outside (.leaf 9 w6) .outside (.leaf 9 w7)) (.quad .outside (.leaf 9 w6) .outside (.leaf 9 w7))))
+private theorem v14 : t14.check shape ⟨2056,4⟩ ⟨8,2052⟩ ⟨(-824633720832),274877906944,137438953472⟩ = true := by decide +kernel
+private def t15 : CoverTree := (.branch 0 3 t13 t14)
+private theorem v15 : t15.check shape ⟨2048,4⟩ ⟨0,2052⟩ ⟨(-824633720832),274877906944,137438953472⟩ = true := branch_accept (by decide +kernel) v13 v14
+private def t16 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad .outside (.leaf 9 w6) .outside (.leaf 9 w7)) (.quad .outside (.leaf 9 w6) .outside (.leaf 9 w7))) (.branch 0 7 (.quad .outside (.leaf 9 w6) .outside (.leaf 9 w7)) (.quad .outside (.leaf 9 w6) .outside (.leaf 9 w7))))
+private theorem v16 : t16.check shape ⟨2052,8⟩ ⟨4,2056⟩ ⟨(-824633720832),274877906944,137438953472⟩ = true := by decide +kernel
+private def t17 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad .outside (.leaf 9 w6) .outside (.leaf 9 w7)) (.quad .outside (.leaf 9 w6) .outside (.leaf 9 w7))) (.branch 0 7 (.quad .outside (.leaf 9 w6) .outside (.leaf 9 w7)) (.quad .outside (.leaf 9 w6) .outside (.leaf 9 w7))))
+private theorem v17 : t17.check shape ⟨2060,0⟩ ⟨12,2048⟩ ⟨(-824633720832),274877906944,137438953472⟩ = true := by decide +kernel
+private def t18 : CoverTree := (.branch 0 3 t16 t17)
+private theorem v18 : t18.check shape ⟨2052,0⟩ ⟨4,2048⟩ ⟨(-824633720832),274877906944,137438953472⟩ = true := branch_accept (by decide +kernel) v16 v17
+private def t19 : CoverTree := (.branch 0 2 t15 t18)
+private theorem v19 : t19.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-824633720832),274877906944,137438953472⟩ = true := branch_accept (by decide +kernel) v15 v18
+private def t20 : CoverTree := (.leaf 7 w8)
+private theorem v20 : t20.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-687194767360),274877906944,137438953472⟩ = true := by decide +kernel
+private def t21 : CoverTree := .outside
+private theorem v21 : t21.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-824633720832),412316860416,137438953472⟩ = true := by decide +kernel
+private def t22 : CoverTree := (.leaf 9 w9)
+private theorem v22 : t22.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-687194767360),412316860416,137438953472⟩ = true := by decide +kernel
+private def t23 : CoverTree := (.quad t19 t20 t21 t22)
+private theorem v23 : t23.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-824633720832),274877906944,274877906944⟩ = true := quad_accept (by decide +kernel) v19 v20 v21 v22
+private def t24 : CoverTree := (.quad t0 t11 t12 t23)
+private theorem v24 : t24.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-1099511627776),0,549755813888⟩ = true := quad_accept (by decide +kernel) v0 v11 v12 v23
+private def t25 : CoverTree := (.quad (.leaf 4 w10) (.leaf 1 w11) (.leaf 7 w12) (.leaf 4 w13))
+private theorem v25 : t25.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-549755813888),0,549755813888⟩ = true := by decide +kernel
+private def t26 : CoverTree := (.quad .outside (.quad .outside (.leaf 7 w14) .outside .outside) .outside .outside)
+private theorem v26 : t26.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-1099511627776),549755813888,549755813888⟩ = true := by decide +kernel
+private def t27 : CoverTree := (.leaf 9 w15)
+private theorem v27 : t27.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-549755813888),549755813888,137438953472⟩ = true := by decide +kernel
+private def t28 : CoverTree := (.leaf 7 w16)
+private theorem v28 : t28.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-412316860416),549755813888,137438953472⟩ = true := by decide +kernel
+private def t29 : CoverTree := .outside
+private theorem v29 : t29.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-549755813888),687194767360,137438953472⟩ = true := by decide +kernel
+private def t30 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 9 w17) (.leaf 9 w18) .outside .outside) (.quad (.leaf 9 w17) (.leaf 9 w18) .outside .outside)) (.branch 0 7 (.quad (.leaf 9 w17) (.leaf 9 w18) .outside .outside) (.quad (.leaf 9 w17) (.leaf 9 w18) .outside .outside)))
+private theorem v30 : t30.check shape ⟨2048,12⟩ ⟨0,2060⟩ ⟨(-412316860416),687194767360,137438953472⟩ = true := by decide +kernel
+private def t31 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 9 w17) (.leaf 9 w18) .outside .outside) (.quad (.leaf 9 w17) (.leaf 9 w18) .outside .outside)) (.branch 0 7 (.quad (.leaf 9 w17) (.leaf 9 w18) .outside .outside) (.quad (.leaf 9 w17) (.leaf 9 w18) .outside .outside)))
+private theorem v31 : t31.check shape ⟨2056,4⟩ ⟨8,2052⟩ ⟨(-412316860416),687194767360,137438953472⟩ = true := by decide +kernel
+private def t32 : CoverTree := (.branch 0 3 t30 t31)
+private theorem v32 : t32.check shape ⟨2048,4⟩ ⟨0,2052⟩ ⟨(-412316860416),687194767360,137438953472⟩ = true := branch_accept (by decide +kernel) v30 v31
+private def t33 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 9 w17) (.leaf 9 w18) .outside .outside) (.quad (.leaf 9 w17) (.leaf 9 w18) .outside .outside)) (.branch 0 7 (.quad (.leaf 9 w17) (.leaf 9 w18) .outside .outside) (.quad (.leaf 9 w17) (.leaf 9 w18) .outside .outside)))
+private theorem v33 : t33.check shape ⟨2052,8⟩ ⟨4,2056⟩ ⟨(-412316860416),687194767360,137438953472⟩ = true := by decide +kernel
+private def t34 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 9 w17) (.leaf 9 w18) .outside .outside) (.quad (.leaf 9 w17) (.leaf 9 w18) .outside .outside)) (.branch 0 7 (.quad (.leaf 9 w17) (.leaf 9 w18) .outside .outside) (.quad (.leaf 9 w17) (.leaf 9 w18) .outside .outside)))
+private theorem v34 : t34.check shape ⟨2060,0⟩ ⟨12,2048⟩ ⟨(-412316860416),687194767360,137438953472⟩ = true := by decide +kernel
+private def t35 : CoverTree := (.branch 0 3 t33 t34)
+private theorem v35 : t35.check shape ⟨2052,0⟩ ⟨4,2048⟩ ⟨(-412316860416),687194767360,137438953472⟩ = true := branch_accept (by decide +kernel) v33 v34
+private def t36 : CoverTree := (.branch 0 2 t32 t35)
+private theorem v36 : t36.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-412316860416),687194767360,137438953472⟩ = true := branch_accept (by decide +kernel) v32 v35
+private def t37 : CoverTree := (.quad t27 t28 t29 t36)
+private theorem v37 : t37.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-549755813888),549755813888,274877906944⟩ = true := quad_accept (by decide +kernel) v27 v28 v29 v36
+private def t38 : CoverTree := (.leaf 6 w19)
+private theorem v38 : t38.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-274877906944),549755813888,137438953472⟩ = true := by decide +kernel
+private def t39 : CoverTree := (.leaf 5 w20)
+private theorem v39 : t39.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-137438953472),549755813888,137438953472⟩ = true := by decide +kernel
+private def t40 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 7 w21) (.leaf 7 w22) .outside (.leaf 10 w23)) (.quad (.leaf 7 w21) (.leaf 7 w22) .outside (.leaf 10 w23))) (.branch 0 7 (.quad (.leaf 7 w21) (.leaf 7 w22) .outside (.leaf 10 w23)) (.quad (.leaf 7 w21) (.leaf 7 w22) .outside (.leaf 10 w23))))
+private theorem v40 : t40.check shape ⟨2048,12⟩ ⟨0,2060⟩ ⟨(-274877906944),687194767360,137438953472⟩ = true := by decide +kernel
+private def t41 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 7 w21) (.leaf 7 w22) .outside (.leaf 10 w23)) (.quad (.leaf 7 w21) (.leaf 7 w22) .outside (.leaf 10 w23))) (.branch 0 7 (.quad (.leaf 7 w21) (.leaf 7 w22) .outside (.leaf 10 w23)) (.quad (.leaf 7 w21) (.leaf 7 w22) .outside (.leaf 10 w23))))
+private theorem v41 : t41.check shape ⟨2056,4⟩ ⟨8,2052⟩ ⟨(-274877906944),687194767360,137438953472⟩ = true := by decide +kernel
+private def t42 : CoverTree := (.branch 0 3 t40 t41)
+private theorem v42 : t42.check shape ⟨2048,4⟩ ⟨0,2052⟩ ⟨(-274877906944),687194767360,137438953472⟩ = true := branch_accept (by decide +kernel) v40 v41
+private def t43 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 7 w21) (.leaf 7 w22) .outside (.leaf 10 w23)) (.quad (.leaf 7 w21) (.leaf 7 w22) .outside (.leaf 10 w23))) (.branch 0 7 (.quad (.leaf 7 w21) (.leaf 7 w22) .outside (.leaf 10 w23)) (.quad (.leaf 7 w21) (.leaf 7 w22) .outside (.leaf 10 w23))))
+private theorem v43 : t43.check shape ⟨2052,8⟩ ⟨4,2056⟩ ⟨(-274877906944),687194767360,137438953472⟩ = true := by decide +kernel
+private def t44 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 7 w21) (.leaf 7 w22) .outside (.leaf 10 w23)) (.quad (.leaf 7 w21) (.leaf 7 w22) .outside (.leaf 10 w23))) (.branch 0 7 (.quad (.leaf 7 w21) (.leaf 7 w22) .outside (.leaf 10 w23)) (.quad (.leaf 7 w21) (.leaf 7 w22) .outside (.leaf 10 w23))))
+private theorem v44 : t44.check shape ⟨2060,0⟩ ⟨12,2048⟩ ⟨(-274877906944),687194767360,137438953472⟩ = true := by decide +kernel
+private def t45 : CoverTree := (.branch 0 3 t43 t44)
+private theorem v45 : t45.check shape ⟨2052,0⟩ ⟨4,2048⟩ ⟨(-274877906944),687194767360,137438953472⟩ = true := branch_accept (by decide +kernel) v43 v44
+private def t46 : CoverTree := (.branch 0 2 t42 t45)
+private theorem v46 : t46.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-274877906944),687194767360,137438953472⟩ = true := branch_accept (by decide +kernel) v42 v45
+private def t47 : CoverTree := (.leaf 13 w24)
+private theorem v47 : t47.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-137438953472),687194767360,137438953472⟩ = true := by decide +kernel
+private def t48 : CoverTree := (.quad t38 t39 t46 t47)
+private theorem v48 : t48.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-274877906944),549755813888,274877906944⟩ = true := quad_accept (by decide +kernel) v38 v39 v46 v47
+private def t49 : CoverTree := .outside
+private theorem v49 : t49.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-549755813888),824633720832,274877906944⟩ = true := by decide +kernel
+private def t50 : CoverTree := .outside
+private theorem v50 : t50.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-274877906944),824633720832,274877906944⟩ = true := by decide +kernel
+private def t51 : CoverTree := (.quad t37 t48 t49 t50)
+private theorem v51 : t51.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-549755813888),549755813888,549755813888⟩ = true := quad_accept (by decide +kernel) v37 v48 v49 v50
+def left : CoverTree := (.quad t24 t25 t26 t51)
+private theorem v52 : left.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨(-1099511627776),0,1099511627776⟩ = true := quad_accept (by decide +kernel) v24 v25 v26 v51
+private def t53 : CoverTree := (.quad (.leaf 1 w25) (.leaf 4 w26) (.leaf 4 w27) (.leaf 7 w28))
+private theorem v53 : t53.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨0,0,549755813888⟩ = true := by decide +kernel
+private def t54 : CoverTree := (.leaf 5 w29)
+private theorem v54 : t54.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨549755813888,0,137438953472⟩ = true := by decide +kernel
+private def t55 : CoverTree := (.leaf 13 w30)
+private theorem v55 : t55.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨687194767360,0,137438953472⟩ = true := by decide +kernel
+private def t56 : CoverTree := (.leaf 6 w31)
+private theorem v56 : t56.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨549755813888,137438953472,137438953472⟩ = true := by decide +kernel
+private def t57 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 7 w32) (.leaf 10 w33) (.leaf 7 w34) .outside) (.quad (.leaf 7 w32) (.leaf 10 w33) (.leaf 7 w34) .outside)) (.branch 0 7 (.quad (.leaf 7 w32) (.leaf 10 w33) (.leaf 7 w34) .outside) (.quad (.leaf 7 w32) (.leaf 10 w33) (.leaf 7 w34) .outside)))
+private theorem v57 : t57.check shape ⟨2048,12⟩ ⟨0,2060⟩ ⟨687194767360,137438953472,137438953472⟩ = true := by decide +kernel
+private def t58 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 7 w32) (.leaf 10 w33) (.leaf 7 w34) .outside) (.quad (.leaf 7 w32) (.leaf 10 w33) (.leaf 7 w34) .outside)) (.branch 0 7 (.quad (.leaf 7 w32) (.leaf 10 w33) (.leaf 7 w34) .outside) (.quad (.leaf 7 w32) (.leaf 10 w33) (.leaf 7 w34) .outside)))
+private theorem v58 : t58.check shape ⟨2056,4⟩ ⟨8,2052⟩ ⟨687194767360,137438953472,137438953472⟩ = true := by decide +kernel
+private def t59 : CoverTree := (.branch 0 3 t57 t58)
+private theorem v59 : t59.check shape ⟨2048,4⟩ ⟨0,2052⟩ ⟨687194767360,137438953472,137438953472⟩ = true := branch_accept (by decide +kernel) v57 v58
+private def t60 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 7 w32) (.leaf 10 w33) (.leaf 7 w34) .outside) (.quad (.leaf 7 w32) (.leaf 10 w33) (.leaf 7 w34) .outside)) (.branch 0 7 (.quad (.leaf 7 w32) (.leaf 10 w33) (.leaf 7 w34) .outside) (.quad (.leaf 7 w32) (.leaf 10 w33) (.leaf 7 w34) .outside)))
+private theorem v60 : t60.check shape ⟨2052,8⟩ ⟨4,2056⟩ ⟨687194767360,137438953472,137438953472⟩ = true := by decide +kernel
+private def t61 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 7 w32) (.leaf 10 w33) (.leaf 7 w34) .outside) (.quad (.leaf 7 w32) (.leaf 10 w33) (.leaf 7 w34) .outside)) (.branch 0 7 (.quad (.leaf 7 w32) (.leaf 10 w33) (.leaf 7 w34) .outside) (.quad (.leaf 7 w32) (.leaf 10 w33) (.leaf 7 w34) .outside)))
+private theorem v61 : t61.check shape ⟨2060,0⟩ ⟨12,2048⟩ ⟨687194767360,137438953472,137438953472⟩ = true := by decide +kernel
+private def t62 : CoverTree := (.branch 0 3 t60 t61)
+private theorem v62 : t62.check shape ⟨2052,0⟩ ⟨4,2048⟩ ⟨687194767360,137438953472,137438953472⟩ = true := branch_accept (by decide +kernel) v60 v61
+private def t63 : CoverTree := (.branch 0 2 t59 t62)
+private theorem v63 : t63.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨687194767360,137438953472,137438953472⟩ = true := branch_accept (by decide +kernel) v59 v62
+private def t64 : CoverTree := (.quad t54 t55 t56 t63)
+private theorem v64 : t64.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨549755813888,0,274877906944⟩ = true := quad_accept (by decide +kernel) v54 v55 v56 v63
+private def t65 : CoverTree := .outside
+private theorem v65 : t65.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨824633720832,0,274877906944⟩ = true := by decide +kernel
+private def t66 : CoverTree := (.leaf 7 w35)
+private theorem v66 : t66.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨549755813888,274877906944,137438953472⟩ = true := by decide +kernel
+private def t67 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 9 w36) .outside (.leaf 9 w37) .outside) (.quad (.leaf 9 w36) .outside (.leaf 9 w37) .outside)) (.branch 0 7 (.quad (.leaf 9 w36) .outside (.leaf 9 w37) .outside) (.quad (.leaf 9 w36) .outside (.leaf 9 w37) .outside)))
+private theorem v67 : t67.check shape ⟨2048,12⟩ ⟨0,2060⟩ ⟨687194767360,274877906944,137438953472⟩ = true := by decide +kernel
+private def t68 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 9 w36) .outside (.leaf 9 w37) .outside) (.quad (.leaf 9 w36) .outside (.leaf 9 w37) .outside)) (.branch 0 7 (.quad (.leaf 9 w36) .outside (.leaf 9 w37) .outside) (.quad (.leaf 9 w36) .outside (.leaf 9 w37) .outside)))
+private theorem v68 : t68.check shape ⟨2056,4⟩ ⟨8,2052⟩ ⟨687194767360,274877906944,137438953472⟩ = true := by decide +kernel
+private def t69 : CoverTree := (.branch 0 3 t67 t68)
+private theorem v69 : t69.check shape ⟨2048,4⟩ ⟨0,2052⟩ ⟨687194767360,274877906944,137438953472⟩ = true := branch_accept (by decide +kernel) v67 v68
+private def t70 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 9 w36) .outside (.leaf 9 w37) .outside) (.quad (.leaf 9 w36) .outside (.leaf 9 w37) .outside)) (.branch 0 7 (.quad (.leaf 9 w36) .outside (.leaf 9 w37) .outside) (.quad (.leaf 9 w36) .outside (.leaf 9 w37) .outside)))
+private theorem v70 : t70.check shape ⟨2052,8⟩ ⟨4,2056⟩ ⟨687194767360,274877906944,137438953472⟩ = true := by decide +kernel
+private def t71 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 9 w36) .outside (.leaf 9 w37) .outside) (.quad (.leaf 9 w36) .outside (.leaf 9 w37) .outside)) (.branch 0 7 (.quad (.leaf 9 w36) .outside (.leaf 9 w37) .outside) (.quad (.leaf 9 w36) .outside (.leaf 9 w37) .outside)))
+private theorem v71 : t71.check shape ⟨2060,0⟩ ⟨12,2048⟩ ⟨687194767360,274877906944,137438953472⟩ = true := by decide +kernel
+private def t72 : CoverTree := (.branch 0 3 t70 t71)
+private theorem v72 : t72.check shape ⟨2052,0⟩ ⟨4,2048⟩ ⟨687194767360,274877906944,137438953472⟩ = true := branch_accept (by decide +kernel) v70 v71
+private def t73 : CoverTree := (.branch 0 2 t69 t72)
+private theorem v73 : t73.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨687194767360,274877906944,137438953472⟩ = true := branch_accept (by decide +kernel) v69 v72
+private def t74 : CoverTree := (.leaf 9 w38)
+private theorem v74 : t74.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨549755813888,412316860416,137438953472⟩ = true := by decide +kernel
+private def t75 : CoverTree := .outside
+private theorem v75 : t75.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨687194767360,412316860416,137438953472⟩ = true := by decide +kernel
+private def t76 : CoverTree := (.quad t66 t73 t74 t75)
+private theorem v76 : t76.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨549755813888,274877906944,274877906944⟩ = true := quad_accept (by decide +kernel) v66 v73 v74 v75
+private def t77 : CoverTree := .outside
+private theorem v77 : t77.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨824633720832,274877906944,274877906944⟩ = true := by decide +kernel
+private def t78 : CoverTree := (.quad t64 t65 t76 t77)
+private theorem v78 : t78.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨549755813888,0,549755813888⟩ = true := quad_accept (by decide +kernel) v64 v65 v76 v77
+private def t79 : CoverTree := (.leaf 5 w39)
+private theorem v79 : t79.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨0,549755813888,137438953472⟩ = true := by decide +kernel
+private def t80 : CoverTree := (.leaf 6 w40)
+private theorem v80 : t80.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨137438953472,549755813888,137438953472⟩ = true := by decide +kernel
+private def t81 : CoverTree := (.leaf 13 w41)
+private theorem v81 : t81.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨0,687194767360,137438953472⟩ = true := by decide +kernel
+private def t82 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 7 w42) (.leaf 7 w43) (.leaf 10 w44) .outside) (.quad (.leaf 7 w42) (.leaf 7 w43) (.leaf 10 w44) .outside)) (.branch 0 7 (.quad (.leaf 7 w42) (.leaf 7 w43) (.leaf 10 w44) .outside) (.quad (.leaf 7 w42) (.leaf 7 w43) (.leaf 10 w44) .outside)))
+private theorem v82 : t82.check shape ⟨2048,12⟩ ⟨0,2060⟩ ⟨137438953472,687194767360,137438953472⟩ = true := by decide +kernel
+private def t83 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 7 w42) (.leaf 7 w43) (.leaf 10 w44) .outside) (.quad (.leaf 7 w42) (.leaf 7 w43) (.leaf 10 w44) .outside)) (.branch 0 7 (.quad (.leaf 7 w42) (.leaf 7 w43) (.leaf 10 w44) .outside) (.quad (.leaf 7 w42) (.leaf 7 w43) (.leaf 10 w44) .outside)))
+private theorem v83 : t83.check shape ⟨2056,4⟩ ⟨8,2052⟩ ⟨137438953472,687194767360,137438953472⟩ = true := by decide +kernel
+private def t84 : CoverTree := (.branch 0 3 t82 t83)
+private theorem v84 : t84.check shape ⟨2048,4⟩ ⟨0,2052⟩ ⟨137438953472,687194767360,137438953472⟩ = true := branch_accept (by decide +kernel) v82 v83
+private def t85 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 7 w42) (.leaf 7 w43) (.leaf 10 w44) .outside) (.quad (.leaf 7 w42) (.leaf 7 w43) (.leaf 10 w44) .outside)) (.branch 0 7 (.quad (.leaf 7 w42) (.leaf 7 w43) (.leaf 10 w44) .outside) (.quad (.leaf 7 w42) (.leaf 7 w43) (.leaf 10 w44) .outside)))
+private theorem v85 : t85.check shape ⟨2052,8⟩ ⟨4,2056⟩ ⟨137438953472,687194767360,137438953472⟩ = true := by decide +kernel
+private def t86 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 7 w42) (.leaf 7 w43) (.leaf 10 w44) .outside) (.quad (.leaf 7 w42) (.leaf 7 w43) (.leaf 10 w44) .outside)) (.branch 0 7 (.quad (.leaf 7 w42) (.leaf 7 w43) (.leaf 10 w44) .outside) (.quad (.leaf 7 w42) (.leaf 7 w43) (.leaf 10 w44) .outside)))
+private theorem v86 : t86.check shape ⟨2060,0⟩ ⟨12,2048⟩ ⟨137438953472,687194767360,137438953472⟩ = true := by decide +kernel
+private def t87 : CoverTree := (.branch 0 3 t85 t86)
+private theorem v87 : t87.check shape ⟨2052,0⟩ ⟨4,2048⟩ ⟨137438953472,687194767360,137438953472⟩ = true := branch_accept (by decide +kernel) v85 v86
+private def t88 : CoverTree := (.branch 0 2 t84 t87)
+private theorem v88 : t88.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨137438953472,687194767360,137438953472⟩ = true := branch_accept (by decide +kernel) v84 v87
+private def t89 : CoverTree := (.quad t79 t80 t81 t88)
+private theorem v89 : t89.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨0,549755813888,274877906944⟩ = true := quad_accept (by decide +kernel) v79 v80 v81 v88
+private def t90 : CoverTree := (.leaf 7 w45)
+private theorem v90 : t90.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨274877906944,549755813888,137438953472⟩ = true := by decide +kernel
+private def t91 : CoverTree := (.leaf 9 w46)
+private theorem v91 : t91.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨412316860416,549755813888,137438953472⟩ = true := by decide +kernel
+private def t92 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 9 w47) (.leaf 9 w48) .outside .outside) (.quad (.leaf 9 w47) (.leaf 9 w48) .outside .outside)) (.branch 0 7 (.quad (.leaf 9 w47) (.leaf 9 w48) .outside .outside) (.quad (.leaf 9 w47) (.leaf 9 w48) .outside .outside)))
+private theorem v92 : t92.check shape ⟨2048,12⟩ ⟨0,2060⟩ ⟨274877906944,687194767360,137438953472⟩ = true := by decide +kernel
+private def t93 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 9 w47) (.leaf 9 w48) .outside .outside) (.quad (.leaf 9 w47) (.leaf 9 w48) .outside .outside)) (.branch 0 7 (.quad (.leaf 9 w47) (.leaf 9 w48) .outside .outside) (.quad (.leaf 9 w47) (.leaf 9 w48) .outside .outside)))
+private theorem v93 : t93.check shape ⟨2056,4⟩ ⟨8,2052⟩ ⟨274877906944,687194767360,137438953472⟩ = true := by decide +kernel
+private def t94 : CoverTree := (.branch 0 3 t92 t93)
+private theorem v94 : t94.check shape ⟨2048,4⟩ ⟨0,2052⟩ ⟨274877906944,687194767360,137438953472⟩ = true := branch_accept (by decide +kernel) v92 v93
+private def t95 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 9 w47) (.leaf 9 w48) .outside .outside) (.quad (.leaf 9 w47) (.leaf 9 w48) .outside .outside)) (.branch 0 7 (.quad (.leaf 9 w47) (.leaf 9 w48) .outside .outside) (.quad (.leaf 9 w47) (.leaf 9 w48) .outside .outside)))
+private theorem v95 : t95.check shape ⟨2052,8⟩ ⟨4,2056⟩ ⟨274877906944,687194767360,137438953472⟩ = true := by decide +kernel
+private def t96 : CoverTree := (.branch 0 5 (.branch 0 7 (.quad (.leaf 9 w47) (.leaf 9 w48) .outside .outside) (.quad (.leaf 9 w47) (.leaf 9 w48) .outside .outside)) (.branch 0 7 (.quad (.leaf 9 w47) (.leaf 9 w48) .outside .outside) (.quad (.leaf 9 w47) (.leaf 9 w48) .outside .outside)))
+private theorem v96 : t96.check shape ⟨2060,0⟩ ⟨12,2048⟩ ⟨274877906944,687194767360,137438953472⟩ = true := by decide +kernel
+private def t97 : CoverTree := (.branch 0 3 t95 t96)
+private theorem v97 : t97.check shape ⟨2052,0⟩ ⟨4,2048⟩ ⟨274877906944,687194767360,137438953472⟩ = true := branch_accept (by decide +kernel) v95 v96
+private def t98 : CoverTree := (.branch 0 2 t94 t97)
+private theorem v98 : t98.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨274877906944,687194767360,137438953472⟩ = true := branch_accept (by decide +kernel) v94 v97
+private def t99 : CoverTree := .outside
+private theorem v99 : t99.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨412316860416,687194767360,137438953472⟩ = true := by decide +kernel
+private def t100 : CoverTree := (.quad t90 t91 t98 t99)
+private theorem v100 : t100.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨274877906944,549755813888,274877906944⟩ = true := quad_accept (by decide +kernel) v90 v91 v98 v99
+private def t101 : CoverTree := .outside
+private theorem v101 : t101.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨0,824633720832,274877906944⟩ = true := by decide +kernel
+private def t102 : CoverTree := .outside
+private theorem v102 : t102.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨274877906944,824633720832,274877906944⟩ = true := by decide +kernel
+private def t103 : CoverTree := (.quad t89 t100 t101 t102)
+private theorem v103 : t103.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨0,549755813888,549755813888⟩ = true := quad_accept (by decide +kernel) v89 v100 v101 v102
+private def t104 : CoverTree := (.quad (.quad (.leaf 7 w49) .outside .outside .outside) .outside .outside .outside)
+private theorem v104 : t104.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨549755813888,549755813888,549755813888⟩ = true := by decide +kernel
+def right : CoverTree := (.quad t53 t78 t103 t104)
+private theorem v105 : right.check shape ⟨2048,0⟩ ⟨0,2048⟩ ⟨0,0,1099511627776⟩ = true := quad_accept (by decide +kernel) v53 v78 v103 v104
+theorem checked : rowCheck (.first 11) left right = true := row_accept v52 v105
+end CycloCells.Rows.E11

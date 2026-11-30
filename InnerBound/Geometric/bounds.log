@@ -1,0 +1,12 @@
+original radius squared: 1/2 < 5041/10000
+equality implies equality of the two logarithms: 142/29 < 6
+argument radius: 71/100 < 268/375
+logarithm of a nontrivial cyclotomic: 180692231/87000000 < 21/10
+the two arguments together: 29/10 < 3
+same stride at least two, opposite signs: 75821681/99180000 < 1
+same stride at least two, first difference at least three: 3197340420455761/3729415950000000 < 1
+same stride at least two, first difference two: 11574246664977659567/12397500000000000000 < 1
+unequal strides starting at four: 58317850821203479451896181192061790777/210796122627051390000000000000000000000 < 29/100
+same stride one, first difference at least thirteen: 2402105304172000587980819981/2479500000000000000000000000 < 1
+real tail: 200/29 < 7
+differentiated tail: 14200/841 < 25

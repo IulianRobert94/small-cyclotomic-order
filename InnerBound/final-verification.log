@@ -1,0 +1,3 @@
+'CycloCells.verifiedCertificates' depends on axioms: [propext, Quot.sound]
+'CycloSmall.nonreal_cyclotomic_coincidence_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycloSmall.conjecture_seven_two_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
