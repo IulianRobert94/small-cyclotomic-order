@@ -8,19 +8,58 @@ on:
 permissions:
   contents: read
 
+env:
+  LEAN_NUM_THREADS: "1"
+
 jobs:
-  build:
+  certificates:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-      - name: Install the pinned Lean toolchain and mathlib cache
+      - name: Install the pinned toolchain and mathlib cache
         uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
         with:
           auto-config: false
           build: false
           use-github-cache: false
           use-mathlib-cache: true
-      - name: Build the proof modules in bounded batches
+      - name: Build this group of certificate modules one at a time
+        run: python3 .github/build_proofs.py --shard ${{ matrix.shard }}
+      - name: Pack the locally built modules
+        run: tar -cf proofs-${{ matrix.shard }}.tar .lake/build
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: proofs-${{ matrix.shard }}
+          path: proofs-${{ matrix.shard }}.tar
+          retention-days: 1
+
+  build:
+    needs: certificates
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Install the pinned toolchain and mathlib cache
+        uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
+        with:
+          auto-config: false
+          build: false
+          use-github-cache: false
+          use-mathlib-cache: true
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          pattern: proofs-*
+          path: compiled
+          merge-multiple: true
+      - name: Restore certificates built in this run
+        run: |
+          for archive in compiled/proofs-*.tar; do
+            tar -xf "$archive"
+          done
+      - name: Compile the remaining proof modules
         run: python3 .github/build_proofs.py
       - name: Check all default targets
         run: lake build
