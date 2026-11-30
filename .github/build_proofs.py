@@ -21,10 +21,14 @@ def modules():
 def assign_rows(rows, count):
     groups = [[] for _ in range(count)]
     sizes = [0] * count
-    for name, path in sorted(rows.items(), key=lambda item: -item[1].stat().st_size):
+    weights = {
+        name: path.stat().st_size + sum(part.stat().st_size for part in path.with_suffix("").glob("*.lean"))
+        for name, path in rows.items()
+    }
+    for name in sorted(rows, key=weights.__getitem__, reverse=True):
         group = min(range(count), key=sizes.__getitem__)
         groups[group].append(name)
-        sizes[group] += path.stat().st_size
+        sizes[group] += weights[name]
     return groups
 
 
