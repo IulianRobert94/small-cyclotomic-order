@@ -1,0 +1,30 @@
+lake build +OuterUniform
+✔ [8888/8903] Built OuterIntervals (41s)
+✔ [8889/8903] Built OuterProfiles (41s)
+✔ [8890/8903] Built FourEnvelope (41s)
+ℹ [8891/8903] Built OuterWinding (48s)
+info: InnerBound/Lean/OuterWinding.lean:59:0: 'CycloOuter.winding_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8892/8903] Built SmallDegrees (67s)
+info: InnerBound/Lean/SmallDegrees.lean:488:0: 'CycloOuter.outer_linear_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8893/8903] Built OuterNodes (39s)
+✔ [8894/8903] Built OuterTail (39s)
+⚠ [8895/8903] Built FourGap (39s)
+info: InnerBound/Lean/FourGap.lean:63:0: 'CycloOuter.outer_gap_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8896/8903] Built OuterBoxes (16s)
+ℹ [8897/8903] Built OuterPolar (16s)
+info: InnerBound/Lean/OuterPolar.lean:72:0: 'CycloOuter.project_F_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InnerBound/Lean/OuterPolar.lean:73:0: 'CycloOuter.real_F_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8898/8903] Built Outer65Glue (17s)
+info: InnerBound/Lean/Outer65Glue.lean:53:0: 'CycloOuter.outer_65_of_two_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8899/8903] Built OuterGeometry (8.3s)
+info: InnerBound/Lean/OuterGeometry.lean:100:0: 'CycloOuter.exclude_two_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8900/8903] Built OuterGapTwoFour (6.1s)
+info: InnerBound/Lean/OuterGapTwoFour.lean:36:0: 'CycloOuter.outer_gap_two_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8901/8903] Built OuterGrid (26s)
+ℹ [8902/8903] Built OuterCover (14s)
+info: InnerBound/Lean/OuterCover.lean:301:0: 'CycloOuter.Mesh.finiteProjected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InnerBound/Lean/OuterCover.lean:302:0: 'CycloOuter.Mesh.finiteReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8903/8903] Built OuterUniform (4.5s)
+info: InnerBound/Lean/OuterUniform.lean:28:0: 'CycloOuter.nonreal_modulus_lt_twenty_thirteenths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InnerBound/Lean/OuterUniform.lean:29:0: 'CycloOuter.nonreal_uniform_annulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8903 jobs).
