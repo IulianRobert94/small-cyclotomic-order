@@ -13,6 +13,8 @@ roots = ["CompareActual", "CompareKeyWeights", "CompareNormalized", "CycloCantor
 
 [[lean_lib]]
 name = "CyclotomicInnerBound"
+# Elaborate the large kernel certificates with one Lean worker.
+weakLeanArgs = ["-j1"]
 srcDir = "InnerBound/Lean"
 roots = [
   "CSAnalytic",
