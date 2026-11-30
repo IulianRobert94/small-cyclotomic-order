@@ -22,7 +22,9 @@ The list of equality cases in the paper omits the pair (1,6). At z = 1+i one has
 
 ## Real coincidences
 
-For all distinct positive m,n and all nonzero real x satisfying Φₘ(x) = Φₙ(x), one has |x| > 51/100. This improves the lower bound 1/2 from Theorem 1.1 and answers the authors’ question about the optimality of 1/2. The positive argument proof uses the Möbius product and the zero Möbius weight on multiples of 4 to improve the tail estimate. At negative arguments a permutation of the indices greater than 2 transfers the result to the positive interval. The two indices 1 and 2 are handled separately. [Proof of the real bound](Interval51Proof.md) · [Positive interval](Interval51Actual.lean) · [Transfer for negative arguments](Interval51NegIdentity.lean) · [Full theorem](Interval51Complete.lean)
+The exact greatest lower bound α satisfies 0.51953279508364 < α < 0.51953279508365. It is unattained, and positive coincidences with Φ₄ approach it arbitrarily closely. [Proof of the sharp bound](SharpProof.md) · [Formal theorem](SharpFinal.lean) · [Exact decimal enclosure](SharpCertified.lean)
+
+An intermediate estimate gives the simpler bound 51/100. For all distinct positive m,n and all nonzero real x satisfying Φₘ(x) = Φₙ(x), one has |x| > 51/100. This improves the lower bound 1/2 from Theorem 1.1 and answers the authors’ question about the optimality of 1/2. The positive argument proof uses the Möbius product and the zero Möbius weight on multiples of 4 to improve the tail estimate. At negative arguments a permutation of the indices greater than 2 transfers the result to the positive interval. The two indices 1 and 2 are handled separately. [Proof of the real bound](Interval51Proof.md) · [Positive interval](Interval51Actual.lean) · [Transfer for negative arguments](Interval51NegIdentity.lean) · [Full theorem](Interval51Complete.lean)
 
 ## Verification and credit
 

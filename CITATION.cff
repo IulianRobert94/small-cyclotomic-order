@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "Please cite IulianRobert94. OpenAI Codex assisted with the proof, literature search and Lean formalization."
-title: "The order type of cyclotomic polynomials at small positive arguments"
+title: "Cyclotomic coincidences and the order at small positive arguments"
 authors:
   - family-names: "IulianRobert94"
     website: "https://github.com/IulianRobert94"
 repository-code: "https://github.com/IulianRobert94/small-cyclotomic-order"
-version: "1.0.0"
+version: "1.1.0"

@@ -1,8 +1,15 @@
-# The order type of cyclotomic polynomials at small positive arguments
+# Cyclotomic coincidences and the order at small positive arguments
 
 **IulianRobert94**, with **OpenAI Codex** assisting with the proof and Lean formalization.
 
-The accompanying note disproves Conjectures 7.2 and 7.3 in *Cyclotomic Coincidences*. A nonreal root for indices 177 and 231 violates the proposed upper bound √2. Infinitely many points for coprime indices violate the other conjecture. The note also improves the authors’ lower bound for real coincidences from 1/2 to 51/100. [Counterexamples, proofs and source](COINCIDENCES.md)
+This repository answers questions posed by Carl Pomerance and Simon Rubinstein-Salzedo in *Cyclotomic Coincidences*. All results below have been checked in Lean. [Original paper](https://doi.org/10.1080/10586458.2019.1660741)
+
+- **The sharp lower bound for real coincidences** lies strictly between 0.51953279508364 and 0.51953279508365. No nonzero real coincidence attains this bound. In every interval immediately above it, Φ₄ coincides with another cyclotomic polynomial. [Proof and numerical certificate](SharpProof.md)
+- **Conjecture 7.2 is false.** Φ₁₇₇ and Φ₂₃₁ take the same value at a nonreal point of modulus approximately 1.415753601, greater than √2. [Counterexample and independent verification](COINCIDENCES.md#conjecture-72)
+- **Conjecture 7.3 is false.** For every prime p ≥ 67 the coprime indices p and 8 give a nonreal coincidence of modulus at most 11/12. Distinct primes give distinct points. [Proof](COINCIDENCES.md#conjecture-73)
+- **The small-argument ordering has a least element followed by the order type of the rationals.** The same ordering works throughout (0,α], up to the sharp real bound above. [WCNT 019:10 proof](CyclotomicOrder.lean) · [Optimal interval](SharpCertified.lean)
+
+## The small-argument order
 
 Carl Pomerance and Simon Rubinstein-Salzedo asked for the order type of the positive integers when indices are compared by the values of their cyclotomic polynomials at a small positive argument. Rubinstein-Salzedo also posed the question as Western Number Theory problem 019:10. [Original paper, end of §6](https://math.dartmouth.edu/~carlp/Cyclo081919.pdf) · [Conference question, p. 5](https://westcoastnumbertheory.org/wp-content/uploads/2021/12/wcnt-problems-2019.pdf#page=5)
 
