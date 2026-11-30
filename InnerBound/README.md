@@ -1,6 +1,8 @@
 # An exclusion disk for nonreal cyclotomic coincidences
 
-**IulianRobert94**, with **OpenAI Codex** assisting with the proof, computation and Lean formalization.
+**Iulian Robert Andrei**, with **OpenAI Codex** assisting with the proof, computation and Lean formalization.
+
+Independent researcher, Bucharest, Romania · [andreiiulianrobert@gmail.com](mailto:andreiiulianrobert@gmail.com) · [GitHub profile](https://github.com/IulianRobert94)
 
 Let Φₙ be the nth cyclotomic polynomial. For any distinct positive integers m and n and any nonreal complex number z,
 

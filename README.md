@@ -1,6 +1,8 @@
 # Cyclotomic coincidences and the order at small positive arguments
 
-**IulianRobert94**, with **OpenAI Codex** assisting with the proof and Lean formalization.
+**Iulian Robert Andrei**, with **OpenAI Codex** assisting with the proof and Lean formalization.
+
+Independent researcher, Bucharest, Romania · [andreiiulianrobert@gmail.com](mailto:andreiiulianrobert@gmail.com) · [GitHub profile](https://github.com/IulianRobert94)
 
 This repository answers questions posed by Carl Pomerance and Simon Rubinstein-Salzedo in *Cyclotomic Coincidences*. All results below have been checked in Lean. [Original paper](https://doi.org/10.1080/10586458.2019.1660741)
 
@@ -53,3 +55,5 @@ The Lean project pins Lean 4.33.1 and its mathlib revision. From a clean checkou
     lake build
 
 The final theorem exhibits a single bijection from the positive indices to the rationals with a bottom element. Its hypotheses on x are exactly 0 < x ≤ 1/2. Historical priority and attribution of the original noncoincidence theorem are documented in the [literature note](PRIORITY.md).
+
+[Software Heritage snapshot of the proof sources](https://archive.softwareheritage.org/swh:1:snp:dc76bbc41910fd463125e670f27cd413f29e4f24/) · [Publication and priority record](PRIORITY.md) · [Lean build history](https://github.com/IulianRobert94/small-cyclotomic-order/actions/workflows/lean.yml)

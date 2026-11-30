@@ -19,3 +19,15 @@ The OpenAlex record for the journal article listed three citing works on the dat
 Title searches for the original paper, the exact order-type question, and combinations of “cyclotomic”, “order type”, “dense”, “rationals”, “small arguments”, and the authors’ names returned the original work and related ordering literature. S. P. Glasby’s 2019 conjecture and OEIS A206225 concern the large-argument order. [Glasby](https://arxiv.org/abs/1903.02951) · [OEIS A206225](https://oeis.org/A206225)
 
 The statement calculated here is order-theoretic density: between two values in the ordering another indexed value exists. This property alone does not settle density in a real interval with the ambient topology.
+
+## Public record
+
+The earliest release listed by GitHub on 30 November 2026 was [v1.1.0](https://github.com/IulianRobert94/small-cyclotomic-order/releases/tag/v1.1.0), published at 2026-11-30T05:46:43Z (UTC). Later additions have their own commit history.
+
+The public [source revision](https://github.com/IulianRobert94/small-cyclotomic-order/commit/d43e8e2efbfc9fe915bad8a9422ca4d4bfdb8875) is preserved in the Software Heritage [snapshot](https://archive.softwareheritage.org/swh:1:snp:dc76bbc41910fd463125e670f27cd413f29e4f24/). [Archive visit](https://archive.softwareheritage.org/api/1/origin/save/2709412/)
+
+Zenodo DOI pending activation of the GitHub integration and deposit of a release.
+
+For the separate complex-coincidence claims, see the [search for earlier results on the complex conjectures](ComplexPriority.md).
+
+The dated records establish availability of the identified versions. The review of prior work is limited to the cited sources. Historical priority remains unconfirmed.

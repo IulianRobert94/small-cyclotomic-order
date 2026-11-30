@@ -1,6 +1,10 @@
 # The lower inequality for nonreal cyclotomic coincidences
 
-For positive distinct m,n and nonreal z, equality Φ_m(z)=Φ_n(z) implies |z|>1/√2. This is the lower inequality in Pomerance and Rubinstein-Salzedo's Conjecture 7.2. The argument below is an ordinary mathematical proof with a finite check in exact integer and rational arithmetic. It does not require a bound on the indices, their primes or their number of factors. The argument was developed for IulianRobert94 with OpenAI Codex. [Authors' final paper, Theorem 1.1 and Conjecture 7.2](https://math.dartmouth.edu/~carlp/Cyclo081919.pdf)
+**Iulian Robert Andrei**
+
+Independent researcher, Bucharest, Romania · [andreiiulianrobert@gmail.com](mailto:andreiiulianrobert@gmail.com) · [GitHub profile](https://github.com/IulianRobert94)
+
+For positive distinct m,n and nonreal z, equality Φ_m(z)=Φ_n(z) implies |z|>1/√2. This is the lower inequality in Pomerance and Rubinstein-Salzedo's Conjecture 7.2. The argument below is an ordinary mathematical proof with a finite check in exact integer and rational arithmetic. It does not require a bound on the indices, their primes or their number of factors. The argument was developed for Iulian Robert Andrei with OpenAI Codex. [Authors' final paper, Theorem 1.1 and Conjecture 7.2](https://math.dartmouth.edu/~carlp/Cyclo081919.pdf)
 
 ## Normalized analytic logarithms
 
