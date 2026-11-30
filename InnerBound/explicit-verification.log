@@ -1,0 +1,22 @@
+lake build +OuterUniform +SharpLinear +PointFinal
+⚠ [8903/8914] Built SmallDegrees (28s)
+info: InnerBound/Lean/SmallDegrees.lean:585:0: 'CycloOuter.outer_linear_small_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InnerBound/Lean/SmallDegrees.lean:586:0: 'CycloOuter.outer_linear_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8905/8914] Built PointData (161s)
+⚠ [8907/8914] Built SharpLinear (148s)
+info: InnerBound/Lean/SharpLinear.lean:158:0: 'CycloOuter.outer_linear_equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InnerBound/Lean/SharpLinear.lean:159:0: 'CycloOuter.outer_linear_sqrt_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InnerBound/Lean/SharpLinear.lean:160:0: 'CycloOuter.outer_linear_sqrt_two_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8908/8914] Built PointCenter (10s)
+ℹ [8910/8914] Built OuterUniform (9.1s)
+info: InnerBound/Lean/OuterUniform.lean:28:0: 'CycloOuter.nonreal_modulus_lt_twenty_thirteenths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InnerBound/Lean/OuterUniform.lean:29:0: 'CycloOuter.nonreal_uniform_annulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8911/8914] Built PointBridge (16s)
+info: PointBridge.lean:253:0: 'CyclotomicPoint.complex_poly_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8912/8914] Built PointHorner (6.0s)
+info: PointHorner.lean:46:0: 'CyclotomicPoint.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8913/8914] Built PointExterior (7.8s)
+info: PointExterior.lean:57:0: 'CyclotomicPoint.root_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8914/8914] Built PointFinal (6.1s)
+info: PointFinal.lean:13:0: 'CyclotomicPoint.coincidence_above_1421' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8914 jobs).

@@ -1,0 +1,5 @@
+# A nonreal cyclotomic coincidence above 1.421
+
+The polynomials $\Phi_{213}$ and $\Phi_{273}$ coincide at a nonreal point of modulus strictly greater than $1.421$. The point is near $-0.486974+1.335062i$. Together with the universal estimate $|z|<20/13$, it gives strict separation from the proposed upper bound $\sqrt{2}$ and a smaller interval for the largest possible radius. [Existence in Lean](../PointFinal.lean) · [Universal estimate](UniformAnnulus.md)
+
+Let $P=\Phi_{273}-\Phi_{213}$. This polynomial is monic of degree 144. We choose a complex rational center $c$ with denominator $2^{2580}$. Homogeneous Horner evaluation gives $|P(c)|<(1/100000)^{144}$ exactly. Since $P(c)$ is the product of the 144 differences between $c$ and the roots, at least one root is within $1/100000$ of $c$. The entire disk lies above the real axis and outside the circle of radius $1.421$. [Cyclotomic identity](../PointBridge.lean) · [Exact evaluation](../PointHorner.lean) · [Root location](../PointExterior.lean) · [Build output](explicit-verification.log)

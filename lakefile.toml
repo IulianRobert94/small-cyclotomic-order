@@ -9,7 +9,7 @@ rev = "0df444a360eaa60ab8c11dca51a86af692955474"
 
 [[lean_lib]]
 name = "CyclotomicOrder"
-roots = ["CompareActual", "CompareKeyWeights", "CompareNormalized", "CycloCantor", "CycloCompare", "CycloInterval", "CycloKey", "CycloKeyOrder", "CycloValue", "CyclotomicOrder", "Interval51Actual", "Interval51Complete", "Interval51Gap", "Interval51Log", "Interval51Lower", "Interval51NegIdentity", "Interval51Same", "Interval51Separate", "Interval51Sparse", "Interval52Compare", "Interval52Log", "Interval52Sparse", "IntervalComplete", "IntervalGap", "IntervalLog", "IntervalSame", "IntervalSeparate", "IntervalWeights", "SharpBoundary", "SharpCertified", "SharpCompareBase", "SharpCrossing", "SharpDecimal", "SharpDecrease", "SharpEndpoints", "SharpFinal", "SharpFirstChange", "SharpInf", "SharpLimit", "SharpNoncrossing", "SharpUniform", "ThreeClaim", "ThreeFamily", "ThreeFinal", "ThreeRoot", "TwoBridge", "TwoCenter", "TwoClose", "TwoData", "TwoEquality", "TwoExterior", "TwoFinal", "TwoHorner"]
+roots = ["CompareActual", "CompareKeyWeights", "CompareNormalized", "CycloCantor", "CycloCompare", "CycloInterval", "CycloKey", "CycloKeyOrder", "CycloValue", "CyclotomicOrder", "Interval51Actual", "Interval51Complete", "Interval51Gap", "Interval51Log", "Interval51Lower", "Interval51NegIdentity", "Interval51Same", "Interval51Separate", "Interval51Sparse", "Interval52Compare", "Interval52Log", "Interval52Sparse", "IntervalComplete", "IntervalGap", "IntervalLog", "IntervalSame", "IntervalSeparate", "IntervalWeights", "SharpBoundary", "SharpCertified", "SharpCompareBase", "SharpCrossing", "SharpDecimal", "SharpDecrease", "SharpEndpoints", "SharpFinal", "SharpFirstChange", "SharpInf", "SharpLimit", "SharpNoncrossing", "SharpUniform", "ThreeClaim", "ThreeFamily", "ThreeFinal", "ThreeRoot", "TwoBridge", "TwoCenter", "TwoClose", "TwoData", "TwoEquality", "TwoExterior", "TwoFinal", "TwoHorner", "PointData", "PointCenter", "PointHorner", "PointBridge", "PointExterior", "PointFinal"]
 
 [[lean_lib]]
 name = "CyclotomicInnerBound"
@@ -198,4 +198,5 @@ roots = [
   "OuterGrid",
   "OuterCover",
   "OuterUniform",
+  "SharpLinear",
 ]
