@@ -1,0 +1,9 @@
+lake build +CircleAllRational +RationalCoincidences +CircleRationalValues
+⚠ [8922/8927] Built CircleRational (19s)
+info: InnerBound/Lean/CircleRational.lean:106:0: 'CycloCircle.rational_norm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8925/8927] Built CircleHalfRoot (6.3s)
+ℹ [8926/8927] Built CircleHalf (4.8s)
+info: InnerBound/Lean/CircleHalf.lean:82:0: 'CycloCircle.exclude_real_half_eqdeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8927/8927] Built CircleAllRational (6.2s)
+info: InnerBound/Lean/CircleAllRational.lean:102:0: 'CycloCircle.all_rational_norm_sq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8927 jobs).

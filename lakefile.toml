@@ -213,4 +213,7 @@ roots = [
   "CircleRational",
   "CircleRationalValues",
   "RationalCoincidences",
+  "CircleHalfRoot",
+  "CircleHalf",
+  "CircleAllRational",
 ]

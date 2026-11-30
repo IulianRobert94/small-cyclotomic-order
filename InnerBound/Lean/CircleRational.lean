@@ -32,7 +32,7 @@ theorem integral_two_inv {m n : ℕ} {z : ℂ} (hm : 0 < m) (hn : 0 < n) (ne : m
   have e : (2:ℂ)*z⁻¹ = (j:ℂ)*((Q.coeff 0:ℂ)*z⁻¹) := by rw [h2];ring
   rw [e];exact mul
 
-private theorem integer_norm_sq {w : ℂ} (hi : IsIntegral ℤ w) {q : ℚ} (hq : ‖w‖^2=(q:ℝ)) :
+theorem integer_norm_sq {w : ℂ} (hi : IsIntegral ℤ w) {q : ℚ} (hq : ‖w‖^2=(q:ℝ)) :
     ∃ j : ℤ, q=(j:ℚ) := by
   have hc : IsIntegral ℤ (conj w) := hi.map (Complex.conjAe.restrictScalars ℤ)
   have h := hi.mul hc
