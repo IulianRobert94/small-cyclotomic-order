@@ -1,0 +1,18 @@
+lake build +BoundaryClassification +CircleRationalValues +RationalCoincidences
+info: InnerBound/Lean/CommonUnit.lean:51:0: 'CycloOuter.common_eval_isUnit_or_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InnerBound/Lean/CircleReciprocal.lean:102:0: 'CycloCircle.reciprocal_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InnerBound/Lean/CircleReciprocal.lean:103:0: 'CycloCircle.quadratic_of_small_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InnerBound/Lean/BoundaryDegree.lean:92:0: 'CycloOuter.boundary_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InnerBound/Lean/BoundaryIndex.lean:54:0: 'CycloOuter.mem_boundaryIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InnerBound/Lean/CircleTrailing.lean:114:0: 'CycloCircle.small_constant_poly_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InnerBound/Lean/QuadraticUnit.lean:78:0: 'CycloOuter.quadratic_unit_or_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InnerBound/Lean/CircleQuadratic.lean:57:0: 'CycloCircle.quadratic_of_coincidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InnerBound/Lean/BoundaryFinite.lean:506:0: 'CycloOuter.BC.boundary_finite_no_nonlinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InnerBound/Lean/BoundaryAssembly.lean:55:0: 'CycloOuter.boundary_classification_of_bridges' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InnerBound/Lean/BoundaryClassification.lean:24:0: 'CycloOuter.sqrt_two_boundary_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8902 jobs).
+info: InnerBound/Lean/CircleRational.lean:106:0: 'CycloCircle.rational_norm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InnerBound/Lean/RationalCoincidences.lean:22:0: 'CycloOuter.rational_squared_modulus_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8907 jobs).
+info: InnerBound/Lean/CircleRationalValues.lean:27:0: 'CycloCircle.rational_norm_sq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8908 jobs).
