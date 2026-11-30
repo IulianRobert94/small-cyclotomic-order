@@ -12,6 +12,12 @@ Put G(z) = F(z) − zᵏ for k ≥ 64. At the center |G(c)| < 1/8, while on the 
 
 ## Conjecture 7.2
 
+There exists a nonreal z with Φ₁₇₇(z) = Φ₂₃₁(z) and |z| > √2. The point is approximately −0.483295202 + 1.330708085i, with modulus approximately 1.415753601. This contradicts the conjectured numerical upper bound. The lower inequality is a separate question. [Final Lean theorem](TwoFinal.lean)
+
+**Lean certificate.** Set P = Φ₂₃₁ − Φ₁₇₇, a monic polynomial of degree 120. The cyclotomic product over divisors recovers its integer coefficients exactly. At a specified dyadic point c, exact Horner evaluation gives |P(c)| < (1/1000)¹²⁰. Factoring P over the complex numbers shows that some root lies within 1/1000 of c, since the product of the 120 distances from c is |P(c)|. Exact coordinate bounds put this entire disk above the real axis and outside the circle of radius √2. [Polynomial identity](TwoBridge.lean) · [Residual](TwoHorner.lean) · [Root location](TwoExterior.lean)
+
+**Short independent certificate.** For the disk of radius 1/100000 about (−483295+1330708i)/1000000, expand P about the center. On the circle the linear term strictly dominates the sum of the moduli of the other terms. Rouché’s theorem gives exactly one root in the disk, and an integer comparison places the disk outside radius √2. Run `python3 verify_exterior.py` to reproduce both inequalities using only Python's standard library. [Exact verifier](verify_exterior.py)
+
 The list of equality cases in the paper omits the pair (1,6). At z = 1+i one has Φ₁(z) = z−1 = i and Φ₆(z) = z²−z+1 = i, and |z| = √2. Complex conjugation gives the second point. [Lean proof of the omitted equality](TwoEquality.lean)
 
 ## Real coincidences
@@ -20,4 +26,4 @@ For all distinct positive m,n and all nonzero real x satisfying Φₘ(x) = Φₙ
 
 ## Verification and credit
 
-Run `lake exe cache get` and `lake build` in the pinned project. The source files print the axioms for the final results. The public commit records this contribution and the role of Codex. A search on the names of both authors, the conjecture numbers, and the article title identified the original conjectures. Historical priority and independent scholarly review remain unconfirmed. [Related publications and citation search](PRIORITY.md)
+Run `lake exe cache get` and `lake build` in the pinned project. The source files print the axioms for the final results. The public commit records this contribution and the role of Codex. A search on the names of both authors, the conjecture numbers, and the article title identified the original conjectures. Historical priority and independent scholarly review remain unconfirmed. [Literature check for both complex conjectures](ComplexPriority.md)

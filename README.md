@@ -2,7 +2,7 @@
 
 **IulianRobert94**, with **OpenAI Codex** assisting with the proof and Lean formalization.
 
-The accompanying note proves that Conjecture 7.3 in *Cyclotomic Coincidences* is false. It also exhibits an overlooked equality case in Conjecture 7.2 and improves the authors’ lower bound for real coincidences from 1/2 to 51/100. [Counterexamples, proofs and source](COINCIDENCES.md)
+The accompanying note disproves Conjectures 7.2 and 7.3 in *Cyclotomic Coincidences*. A nonreal root for indices 177 and 231 violates the proposed upper bound √2. Infinitely many points for coprime indices violate the other conjecture. The note also improves the authors’ lower bound for real coincidences from 1/2 to 51/100. [Counterexamples, proofs and source](COINCIDENCES.md)
 
 Carl Pomerance and Simon Rubinstein-Salzedo asked for the order type of the positive integers when indices are compared by the values of their cyclotomic polynomials at a small positive argument. Rubinstein-Salzedo also posed the question as Western Number Theory problem 019:10. [Original paper, end of §6](https://math.dartmouth.edu/~carlp/Cyclo081919.pdf) · [Conference question, p. 5](https://westcoastnumbertheory.org/wp-content/uploads/2021/12/wcnt-problems-2019.pdf#page=5)
 
